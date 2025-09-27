@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "email": "bryan.d@outlook.com",
+      "password": "$2a$10$2CNRoXcEA2LQBRqdRmJzxOg1VVJnekgMtZw3ZLzBcq8JnfO0iH5CO",
+      "nombre": "BRYNA",
+      "edad": 34,
+      "ciudad": "quito",
+      "id": 1
+    }
+  ],
+  "posts": []
+}

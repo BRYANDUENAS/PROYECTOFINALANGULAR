@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { AutorService} from '../../services/autor.service';
+import { AutorService } from '../../services/autor.service';
 import { TablaComponent } from '../tabla/tabla.component';
 
 @Component({
@@ -12,12 +12,14 @@ import { TablaComponent } from '../tabla/tabla.component';
 })
 export class FormularioComponent {
 
-  constructor(private servicio: AutorService){}
+  constructor(private servicio: AutorService) { }
 
-  nombre:any
-  apellido:any
-  id:any
-  email:any
+  nombre: any
+  descripcion: any
+  id: any
+  imagen: any
+  precio: any
+  categoria: any
 
   cargar(form: any) {
 

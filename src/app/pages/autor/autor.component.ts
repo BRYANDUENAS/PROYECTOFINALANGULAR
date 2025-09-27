@@ -12,34 +12,38 @@ import { ActivatedRoute } from '@angular/router';
 })
 export class AutorComponent {
 
-  nombre:any
-  apellido:any
-  id:any
-  email:any
-  
+  nombre: any
+  descripcion: any
+  id: any
+  imagen: any
+  precio: any
+  categoria: any
+
   servicio = inject(AutorService)
   ruta = inject(ActivatedRoute)
-  
+
 
   item: any;
 
   ngOnInit() {
     this.ruta.params.subscribe(r => {
       console.log(r);
-      
-      this.servicio.getProductoID(r['idAutor']).subscribe(p => {
+
+      this.servicio.getProductoID(r['idProducto']).subscribe(p => {
         this.id = p.id
         this.nombre = p.nombre
-        this.apellido = p.apellido
-        this.email= p.email
+        this.descripcion = p.descripcion
+        this.imagen = p.imagen
+        this.precio = p.precio
+        this.categoria = p.categoria
       })
     })
-    
+
   }
 
   editar(data: any) {
     this.servicio.putProductos(data.value).subscribe()
-    window.location.href=''
+    window.location.href = ''
   }
 
 }

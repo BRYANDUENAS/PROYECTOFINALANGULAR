@@ -1,20 +1,21 @@
 <div class="container" style="width: 50%;">
     <form (ngSubmit)="cargar(form)" #form="ngForm">
-        Ingrese id:
-        <input type="text" class="form-control" name="id" [(ngModel)]=id>
 
         Ingrese nombre:
         <input type="text" class="form-control" name="nombre" [(ngModel)]=nombre>
+        Ingrese categoria:
+        <input type="text" class="form-control" name="categoria" [(ngModel)]=categoria>
 
-        Ingrese apellido:
-        <input type="text" class="form-control" name="apellido" [(ngModel)]=apellido>
+        Ingrese descripcion:
+        <input type="text" class="form-control" name="descripcion" [(ngModel)]=descripcion>
 
-        Ingrese email:
-        <input type="text" class="form-control" name="email" [(ngModel)]=email>
+        Ingrese precio:
+        <input type="text" class="form-control" name="precio" [(ngModel)]=precio>
+
+        Ingrese ruta de la imagen:
+        <input type="text" class="form-control" name="imagen" [(ngModel)]=imagen>
 
         <button type="submit" class="btn btn-primary">Ingresar</button>
     </form>
-  
+
 </div>
-
-
